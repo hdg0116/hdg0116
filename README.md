@@ -13,6 +13,8 @@
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />&nbsp
 </div>
 
+<br>
+
 <div align="center">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />&nbsp
   <img alt="styled-components" src="https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styledcomponents&logoColor=FFD35B" />&nbsp
@@ -23,6 +25,8 @@
   <img alt="Emotion" src="https://img.shields.io/badge/Emotion-D26AC2?style=for-the-badge&logo=css&logoColor=white" />&nbsp
   <img alt="vanilla-extract" src="https://img.shields.io/badge/vanilla--extract-8B5CF6?style=for-the-badge&logo=typescript&logoColor=white" />&nbsp
 </div>
+
+<br>
 
 <div align="center">
   <img alt="React Query" src="https://img.shields.io/badge/React%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />&nbsp
